@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ImplementationGuide xmlns="http://hl7.org/fhir">
+    <id value="nlk-test-ig"/>
+    <url value="http://example.org/fhir/ImplementationGuide/nlk-test-ig"/>
+    <version value="0.1.0"/>
+    <name value="NLKTestIG"/>
+    <title value="NLK Test IG"/>
+    <status value="draft"/>
+    <experimental value="true"/>
+    <publisher value="ACME Corp."/>
+    <fhirVersion value="4.0.1"/>
+    <definition>
+        <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-parameter">
+            <extension url="code">
+                <valueString value="special-url"/>
+            </extension>
+            <extension url="value">
+                <valueString value="urn:oid:2.16.578.1.12.4.1.1.7280"/>
+            </extension>
+        </extension>
+        <resource>
+            <reference>
+                <reference value="Patient/example"/>
+            </reference>
+            <name value="Example Patient"/>
+            <description value="Example Patient"/>
+        </resource>
+        <resource>
+            <reference>
+                <reference value="Observation/example-nor"/>
+            </reference>
+            <name value="Example Observation 1"/>
+            <description value="Example Observation 1"/>
+        </resource>
+        <resource>
+            <reference>
+                <reference value="Observation/example-npu"/>
+            </reference>
+            <name value="Example Observation 2"/>
+            <description value="Example Observation 2"/>
+        </resource>
+        <page>
+            <nameUrl value="toc.html"/>
+            <title value="Table of Contents"/>
+            <generation value="html"/>
+            <page>
+                <nameUrl value="index.html"/>
+                <title value="NLK FHIR Terminology IG"/>
+                <generation value="markdown"/>
+            </page>
+            <page>
+                <nameUrl value="acknowledgements.html"/>
+                <title value="Acknowledgements"/>
+                <generation value="markdown"/>
+            </page>
+        </page>
+    </definition>
+</ImplementationGuide>

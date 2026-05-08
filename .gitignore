@@ -1,0 +1,6 @@
+input/vocabulary/codesystem-nlk.xml
+input-cache
+output
+scripts/NLK-*.xml
+temp
+template

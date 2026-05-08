@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StructureDefinition xmlns="http://hl7.org/fhir">
+    <id value="observation-nlk-npu"/>
+    <url value="http://example.org/fhir/StructureDefinition/observation-nlk-npu"/>
+    <name value="ObservationNLKNPU"/>
+    <title value="Observation - NLK/NPU Laboratory Code"/>
+    <status value="draft"/>
+    <experimental value="true"/>
+    <date value="2026-05-08T00:00:00Z"/>
+    <publisher value="Norwegian Health Authorities"/>
+    <description value="Profile constraining Observation.code to laboratory codes from NLK and NPU terminology"/>
+    <fhirVersion value="4.0.1"/>
+    <kind value="resource"/>
+    <abstract value="false"/>
+    <type value="Observation"/>
+    <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Observation"/>
+    <derivation value="constraint"/>
+    <differential>
+        <element id="Observation">
+            <path value="Observation"/>
+        </element>
+        <element id="Observation.code">
+            <path value="Observation.code"/>
+            <min value="1"/>
+            <max value="1"/>
+            <binding>
+                <strength value="required"/>
+                <description value="Codes from NLK and NPU laboratory terminology"/>
+                <valueSet value="http://example.org/fhir/ValueSet/nlk-npu-laboratory-codes"/>
+            </binding>
+        </element>
+    </differential>
+</StructureDefinition>

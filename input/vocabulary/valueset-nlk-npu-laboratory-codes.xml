@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValueSet xmlns="http://hl7.org/fhir">
+    <id value="nlk-npu-laboratory-codes"/>
+    <url value="http://example.org/fhir/ValueSet/nlk-npu-laboratory-codes"/>
+    <name value="NLKNPULaboratoryCodes"/>
+    <title value="NLK and NPU Laboratory Codes"/>
+    <status value="draft"/>
+    <experimental value="true"/>
+    <date value="2026-05-08T00:00:00Z"/>
+    <publisher value="Norwegian Health Authorities"/>
+    <description value="ValueSet combining all laboratory codes from NLK (Norsk laboratoriekodeverk) and NPU terminology"/>
+    <compose>
+        <include>
+            <system value="urn:oid:2.16.578.1.12.4.1.1.7280"/>
+        </include>
+        <include>
+            <system value="http://npu-terminology.org"/>
+        </include>
+    </compose>
+</ValueSet>
